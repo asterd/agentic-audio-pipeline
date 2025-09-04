@@ -21,24 +21,268 @@ def ensure_output_dir(path: str):
 def home():
     return """
     <html>
-      <head><title>Agentic Audio Analyzer v3</title></head>
-      <body style="font-family: Inter, system-ui, Arial; max-width: 900px; margin: 2rem auto;">
-        <h1>Agentic Audio Analyzer v3</h1>
-        <p>Upload → pulizia+speed-up → trascrizione (OpenAI default, altri provider opzionali) → diarization (pyannote) → attribuzione speaker → analisi & sentiment del Cliente.</p>
-        <form action="/analyze" method="post" enctype="multipart/form-data">
-            <label>Audio file: <input type="file" name="file" required></label><br/><br/>
-            <label>Velocità: 
-                <select name="speed">
-                    <option value="2.0">2x</option>
-                    <option value="3.0">3x</option>
+      <head>
+        <title>Agentic Audio Analyzer v3</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+          :root {
+            --bg: #0b0b0c;
+            --card: #141417;
+            --text: #e9e9ec;
+            --muted: #a1a1aa;
+            --accent: #7c5cff;
+            --accent-hover: #6d4dff;
+            --border: #2a2a30;
+            --success: #2ecc71;
+          }
+          
+          * { box-sizing: border-box; }
+          
+          body {
+            font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 1rem;
+            min-height: 100vh;
+          }
+          
+          .container {
+            max-width: 600px;
+            margin: 2rem auto;
+          }
+          
+          .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 0 0 1px rgba(255,255,255,0.05) inset;
+            margin-bottom: 18px;
+          }
+          
+          h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.8rem;
+            font-weight: 700;
+          }
+          
+          .description {
+            color: var(--muted);
+            margin-bottom: 2rem;
+            line-height: 1.5;
+          }
+          
+          .form-group {
+            margin-bottom: 1.5rem;
+          }
+          
+          label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text);
+          }
+          
+          input[type="file"],
+          select {
+            width: 100%;
+            padding: 12px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            font-size: 1rem;
+          }
+          
+          input[type="file"]:focus,
+          select:focus {
+            outline: none;
+            border-color: var(--accent);
+          }
+          
+          .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+          }
+          
+          input[type="checkbox"] {
+            width: auto;
+          }
+          
+          .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+            overflow: hidden;
+          }
+          
+          .submit-btn:hover:not(:disabled) {
+            background: var(--accent-hover);
+          }
+          
+          .submit-btn:disabled {
+            background: var(--muted);
+            cursor: not-allowed;
+            opacity: 0.7;
+          }
+          
+          .submit-btn .btn-text {
+            display: inline-block;
+            transition: opacity 0.2s ease;
+          }
+          
+          .submit-btn.loading .btn-text {
+            opacity: 0;
+          }
+          
+          .loading-spinner {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            transition: opacity 0.2s ease;
+          }
+          
+          .submit-btn.loading .loading-spinner {
+            opacity: 1;
+          }
+          
+          .spinner {
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+          }
+          
+          @keyframes spin {
+            to { transform: rotate(360deg); }
+          }
+          
+          .progress-text {
+            text-align: center;
+            margin-top: 1rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+          }
+          
+          .progress-text.show {
+            opacity: 1;
+          }
+          
+          .footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 2rem;
+          }
+          
+          code {
+            background: var(--bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          }
+        </style>
+      </head>
+      <body>
+        <div class="container">
+          <div class="card">
+            <h1>Agentic Audio Analyzer v3</h1>
+            <p class="description">
+              Upload → pulizia+speed-up → trascrizione (OpenAI default, altri provider opzionali) → 
+              diarization (pyannote) → attribuzione speaker → analisi & sentiment del Cliente.
+            </p>
+            
+            <form id="uploadForm" action="/analyze" method="post" enctype="multipart/form-data">
+              <div class="form-group">
+                <label for="file">Audio file</label>
+                <input type="file" id="file" name="file" accept="audio/*" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="speed">Velocità</label>
+                <select id="speed" name="speed">
+                  <option value="2.0">2x</option>
+                  <option value="3.0">3x</option>
                 </select>
-            </label><br/><br/>
-            <label>Salva JSON: <input type="checkbox" name="save_json" checked></label><br/><br/>
-            <button type="submit">Analizza</button>
-        </form>
-        <p style="margin-top: 1rem; font-size: 0.9rem; color:#666">
-          Le variabili vengono lette da <code>/config/.env</code> montato nel container.
-        </p>
+              </div>
+              
+              <div class="form-group">
+                <div class="checkbox-group">
+                  <input type="checkbox" id="save_json" name="save_json" checked>
+                  <label for="save_json">Salva JSON</label>
+                </div>
+              </div>
+              
+              <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-text">Analizza Audio</span>
+                <div class="loading-spinner">
+                  <div class="spinner"></div>
+                </div>
+              </button>
+              
+              <div class="progress-text" id="progressText">
+                Elaborazione in corso... Questo potrebbe richiedere alcuni minuti.
+              </div>
+            </form>
+          </div>
+          
+          <div class="footer">
+            Le variabili vengono lette da <code>/config/.env</code> montato nel container.
+          </div>
+        </div>
+        
+        <script>
+          document.getElementById('uploadForm').addEventListener('submit', function(e) {
+            const submitBtn = document.getElementById('submitBtn');
+            const progressText = document.getElementById('progressText');
+            const fileInput = document.getElementById('file');
+            
+            // Validate file is selected
+            if (!fileInput.files.length) {
+              e.preventDefault();
+              alert('Seleziona un file audio prima di procedere.');
+              return;
+            }
+            
+            // Show loading state
+            submitBtn.disabled = true;
+            submitBtn.classList.add('loading');
+            progressText.classList.add('show');
+            
+            // Update progress text with file info
+            const fileName = fileInput.files[0].name;
+            progressText.innerHTML = `
+              Elaborando <strong>${fileName}</strong>...<br>
+              <small>Questo potrebbe richiedere alcuni minuti.</small>
+            `;
+          });
+          
+          // Reset form state on page load
+          window.addEventListener('load', function() {
+            const submitBtn = document.getElementById('submitBtn');
+            const progressText = document.getElementById('progressText');
+            
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('loading');
+            progressText.classList.remove('show');
+          });
+        </script>
       </body>
     </html>
     """
