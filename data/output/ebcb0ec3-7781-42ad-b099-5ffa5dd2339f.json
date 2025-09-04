@@ -1,0 +1,973 @@
+{
+  "meta": {
+    "id": "ebcb0ec3-7781-42ad-b099-5ffa5dd2339f",
+    "speed": 2.0,
+    "input_path": "/tmp/tmpqzj9elas.mp3",
+    "cleaned_path": "/tmp/tmpr5vxl7_x.wav",
+    "in_duration_sec": 320.688,
+    "out_duration_sec": 160.314625,
+    "stt_provider": "openai",
+    "diarization_enabled": false,
+    "pyannote_model": null
+  },
+  "transcript": "Hello, Anthony. Hello, this is Anthony. Hi Anthony, my name is Jeff and I'm calling on behalf of Education Experts from Baltimore Third Line. And I see here that you recently filled a form on the internet indicating that an intern is earning a degree. Is that correct? Yes, yes. I only need a few moments of your time to ask you a few questions about the property schools. Are you at least 18 years of age? Ah, yeah, I'm 29. 29, okay. And do you currently have a high school diploma or a GED? Yes, I do. Okay, thank you Anthony. And if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months? Yes, of course. The course I'd like to take up would be Computer Engineering. Computer Engineering, okay. And Anthony, I only need a few moments of your time. Okay. I'd like to verify your information. Your first name is Anthony and your last name is Phyllis, is that correct? Yes. Okay, now if I may ask you, if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months? Yes, definitely. Thank you, Anthony. Could you please verify your complete address, including the city, state, and zip code? It's 1905 Bramblewood Drive, St. Cloud, Florida, 34769. Okay, is the street number 1905? Yeah, 1905. And the street name is Bramblewood Drive, is that correct? Yeah, that's correct. Okay, so it's 1905 Bramblewood Drive, St. Cloud, Florida, 34769. Is that correct? Yeah. Okay, and could you please verify your email address? It's hellaanthony.yahoo.com. Thank you so much for the verification, Anthony. Yeah. Now, you mentioned computer engineering, right? Mm-hmm. Okay, may I ask, on what degree type were you looking to attend? Is it associate or... Whatever I need to do. If I get in the first door, I'd be an associate. I'd probably move my way up the ladder now. Okay, so... But in the first one, I'm going to keep on going. Okay. So, would you be an associate degree for the moment? Yeah. Okay, Anthony, you mentioned that you're 29 years old. Mm-hmm. Now, if I may ask, what's the highest level of education? I dropped out when I was in the 11th grade, and I started doing plumbing. I've actually been doing plumbing for 13 years. I'm a registered apprentice, actually. I'm going to have to take the test to become an attorney. An attorney means I open my own company, and I'm not too fond of plumbing. You know what I'm saying? It means I don't want to do something else besides plumbing for the rest of my life. Okay, and do you have a diploma or a G.D.? I have a G.D. G.D., okay. And what year did you obtain your G.D.? 1999. 1999. Okay, and for your class type reference, would it be online, on campus, or... It'll probably be campus. It'll probably be campus. Campus, okay. And just in case we're not able to find a campus-based school, would you be okay with an online school? Yeah. Okay. And are you a United States citizen? I am. Thank you, and are you associated with the United States military? What was that? Oh, I'm sorry. Are you associated with the United States military? No, I'm not. Okay. And what would be the best time for a school enrollment counselor to contact you? Is it in the morning, afternoon, or evening? Um, pretty much any time of day. Okay. And what is your exact date of birth? 1580. And so that would be October 15th, 1980? That's correct. Okay. Okay, Anthony. Is it possible for you that any school enrollment counselors will be contacting you in the near future, either by phone or by email, and they can answer any questions you may have regarding financial aid, future assistance, their program requirements and policies? Mm-hmm. And so with that, I would just like to thank you for your time. Okay, and once again, we thank you for choosing Education Experts. Okay, thank you. You're welcome. Have a good day. You too. Bye-bye.",
+  "stt_segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Hello, Anthony. Hello, this is Anthony. Hi Anthony, my name is Jeff and I'm calling on behalf of Education Experts from Baltimore Third Line."
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "And I see here that you recently filled a form on the internet indicating that an intern is earning a degree. Is that correct?"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Yes, yes."
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "I only need a few moments of your time to ask you a few questions about the property schools. Are you at least 18 years of age?"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Ah, yeah, I'm 29."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "29, okay. And do you currently have a high school diploma or a GED?"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Yes, I do."
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "Okay, thank you Anthony. And if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "Yes, of course. The course I'd like to take up would be Computer Engineering."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Computer Engineering, okay."
+    },
+    {
+      "start": 25.0,
+      "end": 28.0,
+      "text": "And Anthony, I only need a few moments of your time."
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "text": "Okay."
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "I'd like to verify your information. Your first name is Anthony and your last name is Phyllis, is that correct?"
+    },
+    {
+      "start": 31.0,
+      "end": 32.0,
+      "text": "Yes."
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "text": "Okay, now if I may ask you, if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "Yes, definitely."
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "Thank you, Anthony."
+    },
+    {
+      "start": 38.0,
+      "end": 41.0,
+      "text": "Could you please verify your complete address, including the city, state, and zip code?"
+    },
+    {
+      "start": 41.0,
+      "end": 47.0,
+      "text": "It's 1905 Bramblewood Drive, St. Cloud, Florida, 34769."
+    },
+    {
+      "start": 47.0,
+      "end": 50.0,
+      "text": "Okay, is the street number 1905?"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "text": "Yeah, 1905."
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "And the street name is Bramblewood Drive, is that correct?"
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "text": "Yeah, that's correct."
+    },
+    {
+      "start": 54.0,
+      "end": 58.0,
+      "text": "Okay, so it's 1905 Bramblewood Drive, St. Cloud, Florida, 34769. Is that correct?"
+    },
+    {
+      "start": 58.0,
+      "end": 59.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "text": "Okay, and could you please verify your email address?"
+    },
+    {
+      "start": 60.0,
+      "end": 63.0,
+      "text": "It's hellaanthony.yahoo.com."
+    },
+    {
+      "start": 63.0,
+      "end": 64.0,
+      "text": "Thank you so much for the verification, Anthony."
+    },
+    {
+      "start": 64.0,
+      "end": 65.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "text": "Now, you mentioned computer engineering, right?"
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 67.0,
+      "end": 70.0,
+      "text": "Okay, may I ask, on what degree type were you looking to attend? Is it associate or..."
+    },
+    {
+      "start": 70.0,
+      "end": 73.0,
+      "text": "Whatever I need to do. If I get in the first door, I'd be an associate. I'd probably move my way up the ladder now."
+    },
+    {
+      "start": 73.0,
+      "end": 74.0,
+      "text": "Okay, so..."
+    },
+    {
+      "start": 74.0,
+      "end": 75.0,
+      "text": "But in the first one, I'm going to keep on going."
+    },
+    {
+      "start": 75.0,
+      "end": 78.0,
+      "text": "Okay. So, would you be an associate degree for the moment?"
+    },
+    {
+      "start": 78.0,
+      "end": 79.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 79.0,
+      "end": 81.0,
+      "text": "Okay, Anthony, you mentioned that you're 29 years old."
+    },
+    {
+      "start": 81.0,
+      "end": 82.0,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 82.0,
+      "end": 85.0,
+      "text": "Now, if I may ask, what's the highest level of education?"
+    },
+    {
+      "start": 85.0,
+      "end": 88.0,
+      "text": "I dropped out when I was in the 11th grade, and I started doing plumbing. I've actually been doing plumbing for 13 years."
+    },
+    {
+      "start": 88.0,
+      "end": 91.0,
+      "text": "I'm a registered apprentice, actually. I'm going to have to take the test to become an attorney."
+    },
+    {
+      "start": 91.0,
+      "end": 93.0,
+      "text": "An attorney means I open my own company, and I'm not too fond of plumbing. You know what I'm saying?"
+    },
+    {
+      "start": 93.0,
+      "end": 95.0,
+      "text": "It means I don't want to do something else besides plumbing for the rest of my life."
+    },
+    {
+      "start": 95.0,
+      "end": 97.0,
+      "text": "Okay, and do you have a diploma or a G.D.?"
+    },
+    {
+      "start": 97.0,
+      "end": 98.0,
+      "text": "I have a G.D."
+    },
+    {
+      "start": 98.0,
+      "end": 99.0,
+      "text": "G.D., okay."
+    },
+    {
+      "start": 99.0,
+      "end": 101.0,
+      "text": "And what year did you obtain your G.D.?"
+    },
+    {
+      "start": 101.0,
+      "end": 102.0,
+      "text": "1999."
+    },
+    {
+      "start": 102.0,
+      "end": 103.0,
+      "text": "1999."
+    },
+    {
+      "start": 103.0,
+      "end": 106.0,
+      "text": "Okay, and for your class type reference, would it be online, on campus, or..."
+    },
+    {
+      "start": 106.0,
+      "end": 108.0,
+      "text": "It'll probably be campus. It'll probably be campus."
+    },
+    {
+      "start": 108.0,
+      "end": 109.0,
+      "text": "Campus, okay."
+    },
+    {
+      "start": 110.0,
+      "end": 113.0,
+      "text": "And just in case we're not able to find a campus-based school, would you be okay with an online school?"
+    },
+    {
+      "start": 113.0,
+      "end": 114.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "text": "Okay."
+    },
+    {
+      "start": 115.0,
+      "end": 116.0,
+      "text": "And are you a United States citizen?"
+    },
+    {
+      "start": 116.0,
+      "end": 117.0,
+      "text": "I am."
+    },
+    {
+      "start": 117.0,
+      "end": 119.0,
+      "text": "Thank you, and are you associated with the United States military?"
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "text": "What was that?"
+    },
+    {
+      "start": 120.0,
+      "end": 121.0,
+      "text": "Oh, I'm sorry. Are you associated with the United States military?"
+    },
+    {
+      "start": 121.0,
+      "end": 122.0,
+      "text": "No, I'm not."
+    },
+    {
+      "start": 122.0,
+      "end": 123.0,
+      "text": "Okay."
+    },
+    {
+      "start": 123.0,
+      "end": 126.0,
+      "text": "And what would be the best time for a school enrollment counselor to contact you? Is it in the morning, afternoon, or evening?"
+    },
+    {
+      "start": 126.0,
+      "end": 128.0,
+      "text": "Um, pretty much any time of day."
+    },
+    {
+      "start": 128.0,
+      "end": 129.0,
+      "text": "Okay."
+    },
+    {
+      "start": 129.0,
+      "end": 131.0,
+      "text": "And what is your exact date of birth?"
+    },
+    {
+      "start": 131.0,
+      "end": 132.0,
+      "text": "1580."
+    },
+    {
+      "start": 132.0,
+      "end": 135.0,
+      "text": "And so that would be October 15th, 1980?"
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "text": "That's correct."
+    },
+    {
+      "start": 136.0,
+      "end": 137.0,
+      "text": "Okay."
+    },
+    {
+      "start": 137.0,
+      "end": 138.0,
+      "text": "Okay, Anthony."
+    },
+    {
+      "start": 138.0,
+      "end": 142.0,
+      "text": "Is it possible for you that any school enrollment counselors will be contacting you in the near future, either by phone or by email,"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "text": "and they can answer any questions you may have regarding financial aid, future assistance, their program requirements and policies?"
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 146.0,
+      "end": 148.0,
+      "text": "And so with that, I would just like to thank you for your time."
+    },
+    {
+      "start": 148.0,
+      "end": 150.0,
+      "text": "Okay, and once again, we thank you for choosing Education Experts."
+    },
+    {
+      "start": 150.0,
+      "end": 151.0,
+      "text": "Okay, thank you."
+    },
+    {
+      "start": 151.0,
+      "end": 152.0,
+      "text": "You're welcome. Have a good day."
+    },
+    {
+      "start": 152.0,
+      "end": 153.0,
+      "text": "You too."
+    },
+    {
+      "start": 153.0,
+      "end": 154.0,
+      "text": "Bye-bye."
+    }
+  ],
+  "diarized_segments": null,
+  "speaker_turns": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "speaker": "SPEAKER_00",
+      "text": "Hello, Anthony. Hello, this is Anthony. Hi Anthony, my name is Jeff and I'm calling on behalf of Education Experts from Baltimore Third Line."
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "speaker": "SPEAKER_00",
+      "text": "And I see here that you recently filled a form on the internet indicating that an intern is earning a degree. Is that correct?"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes, yes."
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "speaker": "SPEAKER_00",
+      "text": "I only need a few moments of your time to ask you a few questions about the property schools. Are you at least 18 years of age?"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "speaker": "SPEAKER_00",
+      "text": "Ah, yeah, I'm 29."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "speaker": "SPEAKER_00",
+      "text": "29, okay. And do you currently have a high school diploma or a GED?"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes, I do."
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, thank you Anthony. And if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes, of course. The course I'd like to take up would be Computer Engineering."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "speaker": "SPEAKER_00",
+      "text": "Computer Engineering, okay."
+    },
+    {
+      "start": 25.0,
+      "end": 28.0,
+      "speaker": "SPEAKER_00",
+      "text": "And Anthony, I only need a few moments of your time."
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'd like to verify your information. Your first name is Anthony and your last name is Phyllis, is that correct?"
+    },
+    {
+      "start": 31.0,
+      "end": 32.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes."
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, now if I may ask you, if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yes, definitely."
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "speaker": "SPEAKER_00",
+      "text": "Thank you, Anthony."
+    },
+    {
+      "start": 38.0,
+      "end": 41.0,
+      "speaker": "SPEAKER_00",
+      "text": "Could you please verify your complete address, including the city, state, and zip code?"
+    },
+    {
+      "start": 41.0,
+      "end": 47.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's 1905 Bramblewood Drive, St. Cloud, Florida, 34769."
+    },
+    {
+      "start": 47.0,
+      "end": 50.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, is the street number 1905?"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, 1905."
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "speaker": "SPEAKER_00",
+      "text": "And the street name is Bramblewood Drive, is that correct?"
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah, that's correct."
+    },
+    {
+      "start": 54.0,
+      "end": 58.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, so it's 1905 Bramblewood Drive, St. Cloud, Florida, 34769. Is that correct?"
+    },
+    {
+      "start": 58.0,
+      "end": 59.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, and could you please verify your email address?"
+    },
+    {
+      "start": 60.0,
+      "end": 63.0,
+      "speaker": "SPEAKER_00",
+      "text": "It's hellaanthony.yahoo.com."
+    },
+    {
+      "start": 63.0,
+      "end": 64.0,
+      "speaker": "SPEAKER_00",
+      "text": "Thank you so much for the verification, Anthony."
+    },
+    {
+      "start": 64.0,
+      "end": 65.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "speaker": "SPEAKER_00",
+      "text": "Now, you mentioned computer engineering, right?"
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "speaker": "SPEAKER_00",
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 67.0,
+      "end": 70.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, may I ask, on what degree type were you looking to attend? Is it associate or..."
+    },
+    {
+      "start": 70.0,
+      "end": 73.0,
+      "speaker": "SPEAKER_00",
+      "text": "Whatever I need to do. If I get in the first door, I'd be an associate. I'd probably move my way up the ladder now."
+    },
+    {
+      "start": 73.0,
+      "end": 74.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, so..."
+    },
+    {
+      "start": 74.0,
+      "end": 75.0,
+      "speaker": "SPEAKER_00",
+      "text": "But in the first one, I'm going to keep on going."
+    },
+    {
+      "start": 75.0,
+      "end": 78.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay. So, would you be an associate degree for the moment?"
+    },
+    {
+      "start": 78.0,
+      "end": 79.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 79.0,
+      "end": 81.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, Anthony, you mentioned that you're 29 years old."
+    },
+    {
+      "start": 81.0,
+      "end": 82.0,
+      "speaker": "SPEAKER_00",
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 82.0,
+      "end": 85.0,
+      "speaker": "SPEAKER_00",
+      "text": "Now, if I may ask, what's the highest level of education?"
+    },
+    {
+      "start": 85.0,
+      "end": 88.0,
+      "speaker": "SPEAKER_00",
+      "text": "I dropped out when I was in the 11th grade, and I started doing plumbing. I've actually been doing plumbing for 13 years."
+    },
+    {
+      "start": 88.0,
+      "end": 91.0,
+      "speaker": "SPEAKER_00",
+      "text": "I'm a registered apprentice, actually. I'm going to have to take the test to become an attorney."
+    },
+    {
+      "start": 91.0,
+      "end": 93.0,
+      "speaker": "SPEAKER_00",
+      "text": "An attorney means I open my own company, and I'm not too fond of plumbing. You know what I'm saying?"
+    },
+    {
+      "start": 93.0,
+      "end": 95.0,
+      "speaker": "SPEAKER_00",
+      "text": "It means I don't want to do something else besides plumbing for the rest of my life."
+    },
+    {
+      "start": 95.0,
+      "end": 97.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, and do you have a diploma or a G.D.?"
+    },
+    {
+      "start": 97.0,
+      "end": 98.0,
+      "speaker": "SPEAKER_00",
+      "text": "I have a G.D."
+    },
+    {
+      "start": 98.0,
+      "end": 99.0,
+      "speaker": "SPEAKER_00",
+      "text": "G.D., okay."
+    },
+    {
+      "start": 99.0,
+      "end": 101.0,
+      "speaker": "SPEAKER_00",
+      "text": "And what year did you obtain your G.D.?"
+    },
+    {
+      "start": 101.0,
+      "end": 102.0,
+      "speaker": "SPEAKER_00",
+      "text": "1999."
+    },
+    {
+      "start": 102.0,
+      "end": 103.0,
+      "speaker": "SPEAKER_00",
+      "text": "1999."
+    },
+    {
+      "start": 103.0,
+      "end": 106.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, and for your class type reference, would it be online, on campus, or..."
+    },
+    {
+      "start": 106.0,
+      "end": 108.0,
+      "speaker": "SPEAKER_00",
+      "text": "It'll probably be campus. It'll probably be campus."
+    },
+    {
+      "start": 108.0,
+      "end": 109.0,
+      "speaker": "SPEAKER_00",
+      "text": "Campus, okay."
+    },
+    {
+      "start": 110.0,
+      "end": 113.0,
+      "speaker": "SPEAKER_00",
+      "text": "And just in case we're not able to find a campus-based school, would you be okay with an online school?"
+    },
+    {
+      "start": 113.0,
+      "end": 114.0,
+      "speaker": "SPEAKER_00",
+      "text": "Yeah."
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 115.0,
+      "end": 116.0,
+      "speaker": "SPEAKER_00",
+      "text": "And are you a United States citizen?"
+    },
+    {
+      "start": 116.0,
+      "end": 117.0,
+      "speaker": "SPEAKER_00",
+      "text": "I am."
+    },
+    {
+      "start": 117.0,
+      "end": 119.0,
+      "speaker": "SPEAKER_00",
+      "text": "Thank you, and are you associated with the United States military?"
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "speaker": "SPEAKER_00",
+      "text": "What was that?"
+    },
+    {
+      "start": 120.0,
+      "end": 121.0,
+      "speaker": "SPEAKER_00",
+      "text": "Oh, I'm sorry. Are you associated with the United States military?"
+    },
+    {
+      "start": 121.0,
+      "end": 122.0,
+      "speaker": "SPEAKER_00",
+      "text": "No, I'm not."
+    },
+    {
+      "start": 122.0,
+      "end": 123.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 123.0,
+      "end": 126.0,
+      "speaker": "SPEAKER_00",
+      "text": "And what would be the best time for a school enrollment counselor to contact you? Is it in the morning, afternoon, or evening?"
+    },
+    {
+      "start": 126.0,
+      "end": 128.0,
+      "speaker": "SPEAKER_00",
+      "text": "Um, pretty much any time of day."
+    },
+    {
+      "start": 128.0,
+      "end": 129.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 129.0,
+      "end": 131.0,
+      "speaker": "SPEAKER_00",
+      "text": "And what is your exact date of birth?"
+    },
+    {
+      "start": 131.0,
+      "end": 132.0,
+      "speaker": "SPEAKER_00",
+      "text": "1580."
+    },
+    {
+      "start": 132.0,
+      "end": 135.0,
+      "speaker": "SPEAKER_00",
+      "text": "And so that would be October 15th, 1980?"
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "speaker": "SPEAKER_00",
+      "text": "That's correct."
+    },
+    {
+      "start": 136.0,
+      "end": 137.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay."
+    },
+    {
+      "start": 137.0,
+      "end": 138.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, Anthony."
+    },
+    {
+      "start": 138.0,
+      "end": 142.0,
+      "speaker": "SPEAKER_00",
+      "text": "Is it possible for you that any school enrollment counselors will be contacting you in the near future, either by phone or by email,"
+    },
+    {
+      "start": 142.0,
+      "end": 145.0,
+      "speaker": "SPEAKER_00",
+      "text": "and they can answer any questions you may have regarding financial aid, future assistance, their program requirements and policies?"
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "speaker": "SPEAKER_00",
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 146.0,
+      "end": 148.0,
+      "speaker": "SPEAKER_00",
+      "text": "And so with that, I would just like to thank you for your time."
+    },
+    {
+      "start": 148.0,
+      "end": 150.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, and once again, we thank you for choosing Education Experts."
+    },
+    {
+      "start": 150.0,
+      "end": 151.0,
+      "speaker": "SPEAKER_00",
+      "text": "Okay, thank you."
+    },
+    {
+      "start": 151.0,
+      "end": 152.0,
+      "speaker": "SPEAKER_00",
+      "text": "You're welcome. Have a good day."
+    },
+    {
+      "start": 152.0,
+      "end": 153.0,
+      "speaker": "SPEAKER_00",
+      "text": "You too."
+    },
+    {
+      "start": 153.0,
+      "end": 154.0,
+      "speaker": "SPEAKER_00",
+      "text": "Bye-bye."
+    }
+  ],
+  "attributed_transcript": "[0.00s–6.00s] SPEAKER_00: Hello, Anthony. Hello, this is Anthony. Hi Anthony, my name is Jeff and I'm calling on behalf of Education Experts from Baltimore Third Line.\n[6.00s–9.00s] SPEAKER_00: And I see here that you recently filled a form on the internet indicating that an intern is earning a degree. Is that correct?\n[9.00s–10.00s] SPEAKER_00: Yes, yes.\n[10.00s–14.00s] SPEAKER_00: I only need a few moments of your time to ask you a few questions about the property schools. Are you at least 18 years of age?\n[14.00s–15.00s] SPEAKER_00: Ah, yeah, I'm 29.\n[15.00s–17.00s] SPEAKER_00: 29, okay. And do you currently have a high school diploma or a GED?\n[17.00s–18.00s] SPEAKER_00: Yes, I do.\n[18.00s–21.00s] SPEAKER_00: Okay, thank you Anthony. And if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?\n[21.00s–24.00s] SPEAKER_00: Yes, of course. The course I'd like to take up would be Computer Engineering.\n[24.00s–25.00s] SPEAKER_00: Computer Engineering, okay.\n[25.00s–28.00s] SPEAKER_00: And Anthony, I only need a few moments of your time.\n[28.00s–29.00s] SPEAKER_00: Okay.\n[29.00s–31.00s] SPEAKER_00: I'd like to verify your information. Your first name is Anthony and your last name is Phyllis, is that correct?\n[31.00s–32.00s] SPEAKER_00: Yes.\n[32.00s–36.00s] SPEAKER_00: Okay, now if I may ask you, if we can find a school for you that meets your needs, would you be interested in furthering your education in the next six months?\n[36.00s–37.00s] SPEAKER_00: Yes, definitely.\n[37.00s–38.00s] SPEAKER_00: Thank you, Anthony.\n[38.00s–41.00s] SPEAKER_00: Could you please verify your complete address, including the city, state, and zip code?\n[41.00s–47.00s] SPEAKER_00: It's 1905 Bramblewood Drive, St. Cloud, Florida, 34769.\n[47.00s–50.00s] SPEAKER_00: Okay, is the street number 1905?\n[50.00s–51.00s] SPEAKER_00: Yeah, 1905.\n[51.00s–53.00s] SPEAKER_00: And the street name is Bramblewood Drive, is that correct?\n[53.00s–54.00s] SPEAKER_00: Yeah, that's correct.\n[54.00s–58.00s] SPEAKER_00: Okay, so it's 1905 Bramblewood Drive, St. Cloud, Florida, 34769. Is that correct?\n[58.00s–59.00s] SPEAKER_00: Yeah.\n[59.00s–60.00s] SPEAKER_00: Okay, and could you please verify your email address?\n[60.00s–63.00s] SPEAKER_00: It's hellaanthony.yahoo.com.\n[63.00s–64.00s] SPEAKER_00: Thank you so much for the verification, Anthony.\n[64.00s–65.00s] SPEAKER_00: Yeah.\n[65.00s–66.00s] SPEAKER_00: Now, you mentioned computer engineering, right?\n[66.00s–67.00s] SPEAKER_00: Mm-hmm.\n[67.00s–70.00s] SPEAKER_00: Okay, may I ask, on what degree type were you looking to attend? Is it associate or...\n[70.00s–73.00s] SPEAKER_00: Whatever I need to do. If I get in the first door, I'd be an associate. I'd probably move my way up the ladder now.\n[73.00s–74.00s] SPEAKER_00: Okay, so...\n[74.00s–75.00s] SPEAKER_00: But in the first one, I'm going to keep on going.\n[75.00s–78.00s] SPEAKER_00: Okay. So, would you be an associate degree for the moment?\n[78.00s–79.00s] SPEAKER_00: Yeah.\n[79.00s–81.00s] SPEAKER_00: Okay, Anthony, you mentioned that you're 29 years old.\n[81.00s–82.00s] SPEAKER_00: Mm-hmm.\n[82.00s–85.00s] SPEAKER_00: Now, if I may ask, what's the highest level of education?\n[85.00s–88.00s] SPEAKER_00: I dropped out when I was in the 11th grade, and I started doing plumbing. I've actually been doing plumbing for 13 years.\n[88.00s–91.00s] SPEAKER_00: I'm a registered apprentice, actually. I'm going to have to take the test to become an attorney.\n[91.00s–93.00s] SPEAKER_00: An attorney means I open my own company, and I'm not too fond of plumbing. You know what I'm saying?\n[93.00s–95.00s] SPEAKER_00: It means I don't want to do something else besides plumbing for the rest of my life.\n[95.00s–97.00s] SPEAKER_00: Okay, and do you have a diploma or a G.D.?\n[97.00s–98.00s] SPEAKER_00: I have a G.D.\n[98.00s–99.00s] SPEAKER_00: G.D., okay.\n[99.00s–101.00s] SPEAKER_00: And what year did you obtain your G.D.?\n[101.00s–102.00s] SPEAKER_00: 1999.\n[102.00s–103.00s] SPEAKER_00: 1999.\n[103.00s–106.00s] SPEAKER_00: Okay, and for your class type reference, would it be online, on campus, or...\n[106.00s–108.00s] SPEAKER_00: It'll probably be campus. It'll probably be campus.\n[108.00s–109.00s] SPEAKER_00: Campus, okay.\n[110.00s–113.00s] SPEAKER_00: And just in case we're not able to find a campus-based school, would you be okay with an online school?\n[113.00s–114.00s] SPEAKER_00: Yeah.\n[114.00s–115.00s] SPEAKER_00: Okay.\n[115.00s–116.00s] SPEAKER_00: And are you a United States citizen?\n[116.00s–117.00s] SPEAKER_00: I am.\n[117.00s–119.00s] SPEAKER_00: Thank you, and are you associated with the United States military?\n[119.00s–120.00s] SPEAKER_00: What was that?\n[120.00s–121.00s] SPEAKER_00: Oh, I'm sorry. Are you associated with the United States military?\n[121.00s–122.00s] SPEAKER_00: No, I'm not.\n[122.00s–123.00s] SPEAKER_00: Okay.\n[123.00s–126.00s] SPEAKER_00: And what would be the best time for a school enrollment counselor to contact you? Is it in the morning, afternoon, or evening?\n[126.00s–128.00s] SPEAKER_00: Um, pretty much any time of day.\n[128.00s–129.00s] SPEAKER_00: Okay.\n[129.00s–131.00s] SPEAKER_00: And what is your exact date of birth?\n[131.00s–132.00s] SPEAKER_00: 1580.\n[132.00s–135.00s] SPEAKER_00: And so that would be October 15th, 1980?\n[135.00s–136.00s] SPEAKER_00: That's correct.\n[136.00s–137.00s] SPEAKER_00: Okay.\n[137.00s–138.00s] SPEAKER_00: Okay, Anthony.\n[138.00s–142.00s] SPEAKER_00: Is it possible for you that any school enrollment counselors will be contacting you in the near future, either by phone or by email,\n[142.00s–145.00s] SPEAKER_00: and they can answer any questions you may have regarding financial aid, future assistance, their program requirements and policies?\n[145.00s–146.00s] SPEAKER_00: Mm-hmm.\n[146.00s–148.00s] SPEAKER_00: And so with that, I would just like to thank you for your time.\n[148.00s–150.00s] SPEAKER_00: Okay, and once again, we thank you for choosing Education Experts.\n[150.00s–151.00s] SPEAKER_00: Okay, thank you.\n[151.00s–152.00s] SPEAKER_00: You're welcome. Have a good day.\n[152.00s–153.00s] SPEAKER_00: You too.\n[153.00s–154.00s] SPEAKER_00: Bye-bye.",
+  "analysis": {
+    "title": "Educational Inquiry Call",
+    "executive_summary": "A phone conversation between a representative from Education Experts and Anthony Phyllis regarding educational opportunities in computer engineering.",
+    "participants": {
+      "Cliente?": "Anthony Phyllis, interested in furthering his education.",
+      "Fornitore?": "Jeff, a representative from Education Experts."
+    },
+    "customer": {
+      "label": "Cliente",
+      "confidence": 0.95,
+      "rationale": [
+        "Anthony directly engages with the representative about educational opportunities.",
+        "He answers questions regarding his educational background and preferences."
+      ]
+    },
+    "themes": [
+      {
+        "theme": "Educational Aspirations",
+        "details": "Anthony expresses a desire to pursue a degree in computer engineering and is open to both campus and online learning options."
+      },
+      {
+        "theme": "Demographic Information",
+        "details": "The caller verifies Anthony's age, educational background, and personal information."
+      },
+      {
+        "theme": "Future Contact and Guidance",
+        "details": "Discussion on the possibility of being contacted by school enrollment counselors for further assistance."
+      }
+    ],
+    "timeline": [
+      "00:00:00 – Introduction and verification of Anthony's interest in education.",
+      "00:06:00 – Questions regarding Anthony's age and education level.",
+      "00:21:00 – Discussion of Anthony's desired course of study.",
+      "00:41:00 – Verification of Anthony's personal information including address and email.",
+      "00:138:00 – Closing remarks and confirmation of future contact."
+    ],
+    "action_items": [
+      "Confirm Anthony's contact details with education programs.",
+      "Schedule follow-up call with a school enrollment counselor."
+    ],
+    "risks": [
+      "Anthony may lose interest if follow-up is not timely.",
+      "Competition from other educational institutions may affect enrollment."
+    ],
+    "customer_sentiment": {
+      "label": "Positive",
+      "score": 0.85,
+      "emotions": [
+        "Hopeful",
+        "Engaged",
+        "Motivated"
+      ],
+      "rationale": [
+        "Anthony shows enthusiasm about pursuing further education.",
+        "His affirmative responses indicate a positive outlook on potential opportunities."
+      ]
+    },
+    "customer_quotes": [
+      "Yes, of course. The course I'd like to take up would be Computer Engineering.",
+      "If I get in the first door, I'd be an associate. I'd probably move my way up the ladder now."
+    ]
+  }
+}

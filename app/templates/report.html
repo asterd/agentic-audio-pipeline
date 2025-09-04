@@ -1,0 +1,142 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Report Analisi Conversazione</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root { --bg:#0b0b0c; --card:#141417; --text:#e9e9ec; --muted:#a1a1aa; --accent:#7c5cff; --good:#2ecc71; --bad:#ff6b6b;}
+    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; background: var(--bg); color: var(--text); margin:0; }
+    .container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+    .card { background: var(--card); border-radius: 16px; padding: 20px; box-shadow: 0 0 0 1px rgba(255,255,255,0.05) inset; margin-bottom: 18px; }
+    h1,h2,h3{ margin:0 0 .6rem 0 }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+    .pill { display:inline-block; padding: 4px 10px; border-radius: 999px; background: #1f1f23; border: 1px solid #2a2a30; margin-right: 6px; margin-bottom:6px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9rem; white-space: pre-wrap; }
+    .score { font-weight:700; }
+    .pos { color: var(--good); }
+    .neg { color: var(--bad); }
+    .section-title { font-size: 1.2rem; letter-spacing: .2px; margin-bottom: .6rem;}
+    ul { margin: .3rem 0 .8rem 1.1rem; }
+    blockquote { border-left: 3px solid #2a2a30; padding-left: 10px; color: #c0c0c8; margin: .5rem 0; }
+    .small { font-size: .9rem; }
+    a { color: var(--accent); text-decoration: none; }
+    .kv { display:flex; gap:12px; flex-wrap:wrap; }
+    .kv div { background:#1a1a1d; border:1px solid #2a2a30; padding:8px 10px; border-radius:10px; }
+    .button { display:inline-block; padding: 10px 14px; background: var(--accent); color: white; border-radius: 10px; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1>Analisi Conversazione</h1>
+    <div class="muted">
+      Velocità: {{ '%.2fx'|format(result.meta.speed) }} · 
+      Orig: {{ '%.1f'|format(result.meta.in_duration_sec or 0) }}s · 
+      Proc: {{ '%.1f'|format(result.meta.out_duration_sec or 0) }}s ·
+      STT: {{ result.meta.stt_provider }} ·
+      Diarization: {{ 'ON' if result.meta.diarization_enabled else 'OFF' }}
+      &nbsp;—&nbsp;
+      <a class="button" href="{{ download_url }}" download>↓ Scarica JSON</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="section-title">Titolo & Executive Summary</div>
+      <div class="muted">{{ result.analysis.get('title', '—') }}</div>
+      <p>{{ result.analysis.get('executive_summary', result.analysis.get('summary', '')) }}</p>
+    </div>
+
+    <div class="card">
+      <div class="section-title">Partecipanti</div>
+      <div class="kv">
+        {% for k,v in result.analysis.get('participants', {}).items() %}
+           <div><b>{{k}}:</b> {{v}}</div>
+        {% endfor %}
+      </div>
+      <div class="muted">Cliente inferito: <b>{{ result.analysis.get('customer', {}).get('label', 'Cliente') }}</b></div>
+      {% if result.analysis.get('customer', {}).get('confidence') %}
+        <div class="small muted">Confidenza: {{ (result.analysis.get('customer', {}).get('confidence') * 100) | round(0) }}%</div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Temi chiave</div>
+    <ul>
+      {% for t in result.analysis.get('themes', []) %}
+        <li><b>{{ t.get('theme') or t.get('title') }}</b> — {{ t.get('details') or t.get('summary') }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Andamento / Timeline</div>
+    <ul>
+      {% for ev in result.analysis.get('timeline', []) %}
+        <li>{{ ev }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="section-title">Decisioni & Action Items</div>
+      <ul>
+        {% for a in result.analysis.get('action_items', []) %}
+          <li>{{ a }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="section-title">Rischi & Opportunità</div>
+      <ul>
+        {% for r in result.analysis.get('risks', []) %}
+          <li>{{ r }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Sentiment del Cliente</div>
+    {% set s = result.analysis.get('customer_sentiment', result.analysis.get('sentiment', {})) %}
+    <p>Label: <b>{{ s.get('label','—') }}</b> · Score: <span class="score {% if s.get('score',0) >= 0 %}pos{% else %}neg{% endif %}">{{ '%.2f'|format(s.get('score',0)) }}</span></p>
+    {% if s.get('emotions') %}
+      <div class="muted">Emozioni: {% for e in s.get('emotions') %}<span class="pill">{{ e }}</span>{% endfor %}</div>
+    {% endif %}
+    {% if s.get('rationale') %}
+      <ul>
+        {% for r in s.get('rationale') %}
+          <li>{{ r }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if result.analysis.get('customer_quotes') %}
+      <div class="small muted">Citazioni dal Cliente:</div>
+      {% for q in result.analysis.get('customer_quotes') %}
+        <blockquote>“{{ q }}”</blockquote>
+      {% endfor %}
+    {% endif %}
+  </div>
+
+  <div class="card">
+    <div class="section-title">Transcript attribuito agli speaker</div>
+    <div class="mono">{{ result.attributed_transcript }}</div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Transcript (grezzo)</div>
+    <div class="mono">{{ result.transcript }}</div>
+  </div>
+
+  <div class="muted small" style="text-align:center; padding: 16px;">
+    v3 · ffmpeg + OpenAI (default) + pyannote (diarization) · JSON scaricabile
+  </div>
+</div>
+</body>
+</html>

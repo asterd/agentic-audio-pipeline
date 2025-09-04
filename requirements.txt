@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+jinja2==3.1.4
+python-multipart==0.0.9
+openai>=1.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+# Constraint NumPy to avoid 2.0 breaking changes with pyannote
+numpy<2.0
+# STT local + diarization
+openai-whisper==20231117
+torch==2.6.0+cpu
+torchaudio==2.6.0
+# CPU wheels index is set in Dockerfile
+pyannote.audio==3.1.1
